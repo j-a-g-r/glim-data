@@ -3,41 +3,24 @@
   "version": 1,
   "materials": [
     {
-      "id": "holz-2-mm",
-      "name": "Holz ",
-      "category": "Holz",
-      "thickness_mm": 2.0,
-      "notes": "",
+      "id": "plywood-birch-3-mm",
+      "name": "Plywood (birch)",
+      "category": "Wood",
+      "thickness_mm": 3.0,
+      "notes": "Air assist recommended. Mask with tape to reduce smoke stains.",
       "presets": [
         {
           "mode": "Cut",
-          "speed": 16.0,
-          "power": 60.0,
+          "speed": 8.0,
+          "power": 65.0,
           "passes": 1,
           "line_step": 3,
           "dither": "FloydSteinberg"
         },
         {
-          "mode": "Engrave",
-          "speed": 250.0,
-          "power": 40.0,
-          "passes": 1,
-          "line_step": 3,
-          "dither": "FloydSteinberg"
-        }
-      ]
-    },
-    {
-      "id": "m-2827d4231d3f7a75",
-      "name": "Pape",
-      "category": "Pape",
-      "thickness_mm": 5.0,
-      "notes": "",
-      "presets": [
-        {
-          "mode": "Cut",
-          "speed": 18.0,
-          "power": 70.0,
+          "mode": "Score",
+          "speed": 40.0,
+          "power": 25.0,
           "passes": 1,
           "line_step": 3,
           "dither": "FloydSteinberg"
@@ -45,7 +28,372 @@
         {
           "mode": "Engrave",
           "speed": 300.0,
+          "power": 30.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "plywood-birch-4-mm",
+      "name": "Plywood (birch)",
+      "category": "Wood",
+      "thickness_mm": 4.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 6.0,
+          "power": 70.0,
+          "passes": 2,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 40.0,
+          "power": 25.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 30.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "mdf-3-mm",
+      "name": "MDF",
+      "category": "Wood",
+      "thickness_mm": 3.0,
+      "notes": "Produces a lot of smoke – good ventilation required.",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 6.0,
+          "power": 70.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 35.0,
+          "power": 25.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 250.0,
+          "power": 35.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "basswood-2-mm",
+      "name": "Basswood",
+      "category": "Wood",
+      "thickness_mm": 2.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 12.0,
+          "power": 50.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 50.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 25.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "acrylic-cast-3-mm",
+      "name": "Acrylic (cast)",
+      "category": "Plastic",
+      "thickness_mm": 3.0,
+      "notes": "Cast acrylic engraves frosty white; extruded engraves clear. Never cut PVC!",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 6.0,
+          "power": 65.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 50.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 25.0,
+          "passes": 1,
+          "line_step": 4,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "acrylic-cast-5-mm",
+      "name": "Acrylic (cast)",
+      "category": "Plastic",
+      "thickness_mm": 5.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 3.0,
+          "power": 80.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 50.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 25.0,
+          "passes": 1,
+          "line_step": 4,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "cardboard-2-mm",
+      "name": "Cardboard",
+      "category": "Paper",
+      "thickness_mm": 2.0,
+      "notes": "Watch for flare-ups.",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 20.0,
+          "power": 40.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 80.0,
+          "power": 15.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 350.0,
+          "power": 15.0,
+          "passes": 1,
+          "line_step": 4,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "paper-80-g-m²-0-1-mm",
+      "name": "Paper (80 g/m²)",
+      "category": "Paper",
+      "thickness_mm": 0.1,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 60.0,
+          "power": 15.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 150.0,
           "power": 10.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 400.0,
+          "power": 10.0,
+          "passes": 1,
+          "line_step": 4,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "leather-veg-tan-2-mm",
+      "name": "Leather (veg-tan)",
+      "category": "Textile",
+      "thickness_mm": 2.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 10.0,
+          "power": 55.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 50.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "felt-3-mm",
+      "name": "Felt",
+      "category": "Textile",
+      "thickness_mm": 3.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 20.0,
+          "power": 35.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Score",
+          "speed": 80.0,
+          "power": 15.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "cork-3-mm",
+      "name": "Cork",
+      "category": "Wood",
+      "thickness_mm": 3.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 15.0,
+          "power": 40.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 20.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "anodized-aluminium",
+      "name": "Anodized aluminium",
+      "category": "Metal",
+      "thickness_mm": 0.0,
+      "notes": "Engrave only – removes the anodized layer.",
+      "presets": [
+        {
+          "mode": "Engrave",
+          "speed": 200.0,
+          "power": 40.0,
+          "passes": 1,
+          "line_step": 2,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "category": "Other",
+      "thickness_mm": 0.0,
+      "notes": "Engrave only. Cover with wet paper for smoother results.",
+      "presets": [
+        {
+          "mode": "Engrave",
+          "speed": 150.0,
+          "power": 35.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "category": "Other",
+      "thickness_mm": 0.0,
+      "notes": "Engrave only.",
+      "presets": [
+        {
+          "mode": "Engrave",
+          "speed": 200.0,
+          "power": 40.0,
           "passes": 1,
           "line_step": 3,
           "dither": "FloydSteinberg"
