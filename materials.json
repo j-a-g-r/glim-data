@@ -1,0 +1,56 @@
+{
+  "format": "laserforge.materials",
+  "version": 1,
+  "materials": [
+    {
+      "id": "holz-2-mm",
+      "name": "Holz ",
+      "category": "Holz",
+      "thickness_mm": 2.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 16.0,
+          "power": 60.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 250.0,
+          "power": 40.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    },
+    {
+      "id": "m-2827d4231d3f7a75",
+      "name": "Pape",
+      "category": "Pape",
+      "thickness_mm": 5.0,
+      "notes": "",
+      "presets": [
+        {
+          "mode": "Cut",
+          "speed": 18.0,
+          "power": 70.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        },
+        {
+          "mode": "Engrave",
+          "speed": 300.0,
+          "power": 10.0,
+          "passes": 1,
+          "line_step": 3,
+          "dither": "FloydSteinberg"
+        }
+      ]
+    }
+  ]
+}
